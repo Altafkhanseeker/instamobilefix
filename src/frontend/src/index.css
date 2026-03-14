@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    /* Warm orange/amber theme for trust and professionalism */
+    --background: 0.99 0 0;
+    --foreground: 0.2 0 0;
+    --card: 1 0 0;
+    --card-foreground: 0.2 0 0;
+    --popover: 1 0 0;
+    --popover-foreground: 0.2 0 0;
+    /* Primary: Warm orange */
+    --primary: 0.65 0.19 35;
+    --primary-foreground: 0.99 0 0;
+    /* Secondary: Light amber */
+    --secondary: 0.95 0.05 75;
+    --secondary-foreground: 0.25 0 0;
+    --muted: 0.96 0.01 75;
+    --muted-foreground: 0.5 0 0;
+    --accent: 0.93 0.08 65;
+    --accent-foreground: 0.25 0 0;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.99 0 0;
+    --border: 0.9 0.02 75;
+    --input: 0.9 0.02 75;
+    --ring: 0.65 0.19 35;
+    /* Success: Warm green */
+    --success: 0.65 0.15 145;
+    --success-foreground: 0.99 0 0;
+    /* Warning: Amber */
+    --warning: 0.75 0.15 75;
+    --warning-foreground: 0.2 0 0;
+    --chart-1: 0.65 0.19 35;
+    --chart-2: 0.6 0.15 145;
+    --chart-3: 0.55 0.12 220;
+    --chart-4: 0.75 0.15 75;
+    --chart-5: 0.7 0.18 25;
+  }
+
+  .dark {
+    --background: 0.15 0 0;
+    --foreground: 0.98 0 0;
+    --card: 0.2 0 0;
+    --card-foreground: 0.98 0 0;
+    --popover: 0.18 0 0;
+    --popover-foreground: 0.98 0 0;
+    /* Primary: Bright orange for dark mode */
+    --primary: 0.72 0.19 35;
+    --primary-foreground: 0.15 0 0;
+    --secondary: 0.25 0.05 75;
+    --secondary-foreground: 0.98 0 0;
+    --muted: 0.25 0.02 75;
+    --muted-foreground: 0.65 0 0;
+    --accent: 0.3 0.08 65;
+    --accent-foreground: 0.98 0 0;
+    --destructive: 0.65 0.22 27;
+    --destructive-foreground: 0.98 0 0;
+    --border: 0.3 0.03 75;
+    --input: 0.3 0.03 75;
+    --ring: 0.72 0.19 35;
+    --success: 0.7 0.15 145;
+    --success-foreground: 0.15 0 0;
+    --warning: 0.78 0.15 75;
+    --warning-foreground: 0.15 0 0;
+    --chart-1: 0.72 0.19 35;
+    --chart-2: 0.65 0.15 145;
+    --chart-3: 0.6 0.12 220;
+    --chart-4: 0.78 0.15 75;
+    --chart-5: 0.75 0.18 25;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+      "Roboto", "Oxygen", "Ubuntu", "Cantarell", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
